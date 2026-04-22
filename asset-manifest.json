@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/schnaappchenjaager1/static/css/main.31d6cfe0.css",
+    "main.js": "/schnaappchenjaager1/static/js/main.8fa17fef.js",
+    "static/js/453.be8576c4.chunk.js": "/schnaappchenjaager1/static/js/453.be8576c4.chunk.js",
+    "index.html": "/schnaappchenjaager1/index.html",
+    "main.8fa17fef.js.map": "/schnaappchenjaager1/static/js/main.8fa17fef.js.map",
+    "453.be8576c4.chunk.js.map": "/schnaappchenjaager1/static/js/453.be8576c4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31d6cfe0.css",
+    "static/js/main.8fa17fef.js"
+  ]
+}
